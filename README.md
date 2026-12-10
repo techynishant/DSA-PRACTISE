@@ -34,6 +34,7 @@ Dsa practise
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/techynishant/String-Arrays/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1690-stone-game-vii](https://github.com/techynishant/String-Arrays/tree/master/1690-stone-game-vii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/techynishant/String-Arrays/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2295-replace-elements-in-an-array](https://github.com/techynishant/String-Arrays/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/techynishant/String-Arrays/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3665-twisted-mirror-path-count](https://github.com/techynishant/String-Arrays/tree/master/3665-twisted-mirror-path-count) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/techynishant/String-Arrays/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -41,6 +42,7 @@ Dsa practise
 |  |
 | ------- |
 | [1331-rank-transform-of-an-array](https://github.com/techynishant/String-Arrays/tree/master/1331-rank-transform-of-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/techynishant/String-Arrays/tree/master/2295-replace-elements-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -74,6 +76,7 @@ Dsa practise
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/techynishant/String-Arrays/tree/master/1260-shift-2d-grid) |
+| [2295-replace-elements-in-an-array](https://github.com/techynishant/String-Arrays/tree/master/2295-replace-elements-in-an-array) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/techynishant/String-Arrays/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Backtracking
 |  |
